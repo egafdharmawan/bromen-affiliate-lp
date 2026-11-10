@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const CLOUDINARY_FAVICON = "https://res.cloudinary.com/daxjf0uyj/image/upload/v1787000637/LOGO_BROMEN_f8ncis.png";
+const CLOUDINARY_FAVICON = "https://media.bromen.id/static/affiliates/favicon.png";
 
 export const metadata: Metadata = {
   title: "Bromen Reseller Affiliate Program",

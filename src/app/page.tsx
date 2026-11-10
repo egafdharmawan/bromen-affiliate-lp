@@ -4,25 +4,25 @@ import React, { useEffect, useState, useRef } from 'react';
 import { motion, useInView, animate } from 'framer-motion';
 
 // Replace with your actual Cloudinary base URL
-const CLOUDINARY_BASE = "https://res.cloudinary.com/daxjf0uyj/image/upload/v1787000610/";
+const CLOUDINARY_BASE = "https://media.bromen.id/static/affiliates/";
 
 export default function Home() {
   const features = [
     {
       id: 1,
-      image: `${CLOUDINARY_BASE}/features_01_rx7bi8.png`,
+      image: `${CLOUDINARY_BASE}/features_01-v2.webp`,
       title: "TOP 1 TIKTOK SHOP",
       desc: "Bromen secara konsisten menduduki peringkat #1 dalam kategori Men's Grooming di TikTok Shop. Brand awareness yang sudah matang memudahkan Anda melakukan closing."
     },
     {
       id: 2,
-      image: `${CLOUDINARY_BASE}/features_03_cfcrse.png`,
+      image: `${CLOUDINARY_BASE}/features_03-v2.webp`,
       title: "SHOPEE SUPER BRAND",
       desc: "Mencatatkan volume penjualan fantastis di Shopee setiap bulannya. Menjadi mitra Bromen berarti Anda menjual produk yang sudah dicari oleh jutaan pria."
     },
     {
       id: 3,
-      image: `${CLOUDINARY_BASE}/features_02_takepm.png`,
+      image: `${CLOUDINARY_BASE}/features_02-v2.webp`,
       title: "LAZADA BEST SELLER",
       desc: "Terbukti sebagai produk pilihan utama di Lazada dengan rating 4.9/5. Kepercayaan konsumen yang tinggi meminimalisir hambatan saat Anda menawarkan produk."
     },
@@ -63,7 +63,7 @@ export default function Home() {
             >
               <div className="relative aspect-square w-full max-w-[280px] sm:max-w-[320px] md:max-w-[420px] rounded-[2rem] md:rounded-[2.5rem] overflow-hidden border border-white/10 shadow-2xl">
                 <img 
-                  src={`${CLOUDINARY_BASE}/Hero_01_kpdqqn.jpg`} 
+                  src={`${CLOUDINARY_BASE}/Hero_01.jpg`} 
                   alt="Bromen Achievement"
                   className="w-full h-full object-cover"
                 />
@@ -193,7 +193,7 @@ export default function Home() {
                 className="relative w-full h-[400px] md:h-full rounded-[2.5rem] overflow-hidden border border-white/10 shadow-2xl shadow-black/50"
               >
                 <img 
-                  src={`${CLOUDINARY_BASE}/winner-01_ppnkl4.jpg`} 
+                  src={`${CLOUDINARY_BASE}/winner-01.jpg`} 
                   className="w-full h-full object-cover" 
                   alt="Main Winner" 
                 />
@@ -235,19 +235,19 @@ export default function Home() {
 
             <div className="w-full md:w-1/2 grid grid-cols-2 gap-3 md:gap-4 shrink-0 pb-10 md:pb-0">
               <motion.div whileHover={{ y: -10 }} className="aspect-square rounded-2xl overflow-hidden border border-white/10">
-                <img src={`${CLOUDINARY_BASE}/stats_01_z7d3v2.png`} className="w-full h-full object-cover" alt="Stock" />
+                <img src={`${CLOUDINARY_BASE}/stats_01.jpg`} className="w-full h-full object-cover" alt="Stock" />
               </motion.div>
 
               <motion.div whileHover={{ y: -10 }} className="aspect-square rounded-2xl overflow-hidden border border-white/10 mt-4 md:mt-8">
-                <img src={`${CLOUDINARY_BASE}/stats_02_gyioiv.png`} className="w-full h-full object-cover" alt="Logistics" />
+                <img src={`${CLOUDINARY_BASE}/stats_02-m.jpg`} className="w-full h-full object-cover" alt="Logistics" />
               </motion.div>
 
               <motion.div whileHover={{ y: -10 }} className="aspect-square rounded-2xl overflow-hidden border border-white/10 -mt-4 md:-mt-8">
-                <img src={`${CLOUDINARY_BASE}/stats_03_g67hbe.png`} className="w-full h-full object-cover" alt="Warehouse" />
+                <img src={`${CLOUDINARY_BASE}/stats_03.jpg`} className="w-full h-full object-cover" alt="Warehouse" />
               </motion.div>
               
               <motion.div whileHover={{ y: -10 }} className="aspect-square rounded-2xl overflow-hidden border border-white/10">
-                <img src={`${CLOUDINARY_BASE}/stats_04_sgpfkw.png`} className="w-full h-full object-cover" alt="Distribution" />
+                <img src={`${CLOUDINARY_BASE}/stats_04.jpg`} className="w-full h-full object-cover" alt="Distribution" />
               </motion.div>
 
             </div>
@@ -276,8 +276,8 @@ export default function Home() {
                   </h2>
 
                   <div className="relative w-full max-w-[280px] sm:max-w-[350px] md:max-w-[420px] mt-4 flex justify-center items-center mx-auto">
-                    <img 
-                      src={`${CLOUDINARY_BASE}/LOGO_PUTIH_t6f7d3.png`} 
+                    <img data-logo-size style={{ width: "110px", maxWidth: "40%", height: "auto" }} 
+                      src={`${CLOUDINARY_BASE}/LOGO_PUTIH.png`} 
                       alt="Bromen" 
                       className="w-full h-auto object-contain block" 
                     />
